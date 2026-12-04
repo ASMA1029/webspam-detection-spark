@@ -1,0 +1,9 @@
+pyspark>=3.4,<3.6
+pandas
+numpy
+pyarrow
+scikit-learn
+matplotlib
+# GNN: install torch first (https://pytorch.org), then torch_geometric
+torch
+torch_geometric
