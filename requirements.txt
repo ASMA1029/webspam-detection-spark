@@ -1,4 +1,4 @@
-pyspark>=3.4,<3.6
+pyspark==4.3.0
 pandas
 numpy
 pyarrow
